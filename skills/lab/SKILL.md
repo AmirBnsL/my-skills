@@ -20,7 +20,8 @@ Check whether `lab.md` exists at repo root:
 
 ## Tree map
 
-- `lab-setup` — eval-first init (`lab.md` + sealed end-to-end eval + baseline) and `eval_version` harness fixes (uses `grilling`)
+- `lab-setup` — eval-first init (`lab.md` + project-local stack skills + sealed end-to-end eval + baseline) and `eval_version` harness fixes (uses `grilling`, `find-skills`)
 - `lab-reframe` — constraint updates, `blocked_by` unblocking, pre-mortem, and Local + Constraint-Breaker proposals (uses `research`, `zotero`, `context7`, `obsidian` on demand)
-- `lab-eval` — single-bet `lab/<slug>` Git ratchet, 2-retry crash budget, `WON`/`KILLED` + `blocked_by` logging (uses `prototype` on demand)
-- `lab-tune` — bounded AFK inner hill-climber (`commit → eval → keep/reset`), `.lab/runs.tsv`, 3-miss stuck bridge back to `lab-reframe`
+- `lab-eval` — single-bet `lab/<slug>` Git ratchet, 2-retry crash budget, `WON`/`KILLED` + `blocked_by` logging (uses `prototype`, `git-workflow`, `codebase-design` on demand)
+- `lab-tune` — bounded AFK inner hill-climber (`commit → eval → keep/reset`), `.lab/runs.tsv`, 3-miss stuck bridge back to `lab-reframe` (uses `git-workflow`)
+- `git-workflow` — Conventional Commits with lab trailers, `/pr`-backed `gh pr create` with eval evidence, and GitHub Issue / Matt Pocock stack bridge

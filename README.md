@@ -33,7 +33,8 @@ A minimal user-invoked orchestrator backed by repo-root `lab.md` that separates 
 | Skill | Invocation | Role |
 |---|---|---|
 | [`lab`](skills/lab/SKILL.md) | User-invoked (`/lab`) | Thin root orchestrator; auto-detects setup vs experiment cycle |
-| [`lab-setup`](skills/lab-setup/SKILL.md) | Model-invoked | Eval-first init (`lab.md` + sealed end-to-end eval + baseline) and `eval_version` harness fixes |
+| [`lab-setup`](skills/lab-setup/SKILL.md) | Model-invoked | Eval-first init (`lab.md`, project-local stack skills via `npx skills add -p`, sealed end-to-end eval + baseline) and `eval_version` harness fixes |
 | [`lab-reframe`](skills/lab-reframe/SKILL.md) | Model-invoked | Outer loop: constraint updates, `blocked_by` unblocking, pre-mortem, Local + Constraint-Breaker proposals |
 | [`lab-eval`](skills/lab-eval/SKILL.md) | Model-invoked | Single-bet `lab/<slug>` Git ratchet, 2-retry crash budget, `WON`/`KILLED` + `blocked_by` logging |
 | [`lab-tune`](skills/lab-tune/SKILL.md) | Model-invoked | Inner AFK hill-climber (`.lab/runs.tsv`, bounded iterations) with 3-miss stuck bridge back to `lab-reframe` |
+| [`git-workflow`](skills/git-workflow/SKILL.md) | Model-invoked | Conventional Commits with lab trailers, `/pr`-backed `gh pr create` with eval evidence, and GitHub Issue / Matt Pocock stack bridge |

@@ -15,6 +15,13 @@ Copy into repo-root `lab.md` and fill in during Setup:
 
 <One or two sentences: the end-to-end outcome this lab optimizes for.>
 
+## Stack & Standards
+
+- **Codebase Mode**: `greenfield` | `team` *(team: existing repo linters, conventions, and folder structure win unconditionally; imported skills apply only to newly written code where the repo has no convention)*
+- **Stack**: `<languages / frameworks>`
+- **Project Skills**: `<project-local skills installed via npx skills add -p, loaded only when editing matching files; or "none">`
+- **Tracker Link**: `<optional GitHub Issue / wayfinder:map #N, or local-only>`
+
 ## Constraints
 
 ### Hard (`H#` — non-negotiable invariants)
@@ -59,6 +66,13 @@ Shows an end-to-end, architecture-agnostic eval letting a single omni model comp
 ## Goal
 
 Answer spoken questions about a live camera frame with natural spoken replies on a single consumer GPU.
+
+## Stack & Standards
+
+- **Codebase Mode**: `greenfield`
+- **Stack**: Python 3.12 (`uv`), PyTorch
+- **Project Skills**: `python-best-practices` (project-local, loaded when editing `.py`)
+- **Tracker Link**: `Refs #12`
 
 ## Constraints
 
